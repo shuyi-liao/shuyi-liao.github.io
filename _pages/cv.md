@@ -6,6 +6,10 @@ nav: true
 nav_order: 3
 ---
 
+<p>
+  <a class="btn btn-primary" href="{{ '/assets/pdf/Shuyi_Liao_CV.pdf' | relative_url }}" download>Download CV (PDF)</a>
+</p>
+
 ## Education
 
 **University of Connecticut** — Ph.D. in Computer Science and Engineering, 2024–present  
